@@ -1,0 +1,39 @@
+.display {
+    width: 320px;
+    height: 50px;
+    font-size: 22px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    background-color: rgb(238, 231, 225);
+}
+
+.calc {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 10px;
+    padding: 20px;
+    justify-content: start;
+}
+
+.calc button {
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.op {
+    background: #ffb74d;
+}
+
+.num {
+    background: #e0e0e0;
+}
+
+.func {
+    background: #f5f5f5;
+}
